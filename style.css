@@ -1,0 +1,205 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+body {
+  background-color: #0e0e0e;
+  color: lightgray;
+  background-image: url(./asssets/logo2.jpg);
+}
+
+h1 {
+  color: gold;
+  font-family: "Lobster", sans-serif;
+  margin-bottom: 15px;
+  font-size: 45px;
+  text-shadow: 5px 4px 5px darkgoldenrod;
+  text-align: center;
+}
+h3 {
+  margin-bottom: 10px;
+  color: rgb(182, 6, 6);
+  text-align: center;
+  font-size: 25px;
+}
+
+/* header */
+
+header {
+  padding: 20px;
+  margin-bottom: 100px;
+  border-bottom: 3px solid darkgoldenrod;
+  border-radius: 10px;
+  background-color: #0e0e0e;
+}
+
+/* character image */
+
+.char-img {
+  display: flex;
+  justify-content: center;
+}
+
+.char-img > img {
+  width: 75%;
+  border: 3px solid darkgoldenrod;
+  border-radius: 20px;
+}
+
+/* bio section */
+
+.bio {
+  margin: 100px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  text-align: justify;
+}
+
+/* stats section */
+
+.stats {
+  margin: 100px;
+  padding: 20px;
+}
+
+.stat-container {
+  margin-left: 350px;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+  width: 35vw;
+  padding: 25px;
+}
+
+.stat {
+  width: 500px;
+  background-color: lightcoral;
+  height: 10px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.stat div {
+  height: 10px;
+  position: absolute;
+  background-color: darkred;
+}
+
+.health {
+  width: 95%;
+}
+
+.strength {
+  width: 90%;
+}
+
+.agility {
+  width: 100%;
+}
+
+.defense {
+  width: 85%;
+}
+
+.magic {
+  width: 70%;
+}
+
+.stats span {
+  margin-left: 400px;
+}
+
+/* inventory section */
+
+.inventory {
+  margin: 100px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  row-gap: 15px;
+  text-align: center;
+}
+
+.container div {
+  background-color: gray;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+  margin: 10px;
+  transition: 1s;
+}
+
+.inventory img {
+  width: 80%;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+}
+
+/* ALLIES OR ENEMIES */
+
+.allies {
+  margin: 100px;
+}
+
+.ally-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 30px;
+  margin-bottom: 20px;
+}
+
+.ally-container div {
+  background-color: gray;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+  margin: 10px;
+  text-align: center;
+  transition: 1s;
+}
+
+.ally-container img {
+  width: 80%;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+}
+
+.enemy-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 30px;
+  margin-bottom: 20px;
+}
+
+.enemy-container div {
+  background-color: gray;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+  margin: 10px;
+  text-align: center;
+  transition: 1s;
+}
+
+.enemy-container img {
+  width: 80%;
+  border: 3px solid darkgoldenrod;
+  border-radius: 10px;
+}
+
+.container div:hover,
+.ally-container div:hover,
+.enemy-container div:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px gold;
+}
+
+footer {
+  text-align: center;
+  border-top: 3px solid darkgoldenrod;
+  border-radius: 10px;
+  padding: 30px;
+  background-color: #0e0e0e;
+}
